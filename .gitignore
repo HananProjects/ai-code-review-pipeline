@@ -8,3 +8,8 @@ dist/
 *.egg-info/
 venv/
 .venv/
+
+# Local AI-assistant notes (kept local, never published)
+CLAUDE.md
+AGENTS.md
+.claude/
